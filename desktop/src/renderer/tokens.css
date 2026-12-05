@@ -1,0 +1,212 @@
+/*
+ * Everleaf design tokens (Seed Vault, 2026-12-05). Replaces the illuminated-herbarium set; names are stable.
+ * Copied from the website's tokens.css: the site and the Leafy desktop app read the same values. Day (pale concrete) is the default; night (unlit concrete)
+ * applies under [data-theme="dark"]. Add tokens, never rename.
+ *
+ * The world: a seed vault for keys. Concrete greys, near-black ink, hairline rules, square corners, no gradients,
+ * no frames, no glow. Vault light (the "gold" names, kept for compatibility) is reserved for the one next action
+ * and the next unspent key. Green and red mean up and down, on numbers only. Chain colours tint chain tiles only.
+ */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --el-ground-deep: #e3e6e5;
+  --el-ground: #eceeed;        /* pale concrete */
+  --el-raised: #f5f6f6;        /* bars, wells, table heads */
+  --el-panel: #ffffff;
+  --el-vellum: #ffffff;        /* long reading, receipts, the vault (now plain white) */
+  --el-well: #f1f3f2;
+  --el-hover: #e6e9e8;
+  --el-veil: rgba(236, 238, 237, 0.86);
+  --el-scrim: rgba(10, 14, 13, 0.45);
+
+  --el-ink: #0d1211;
+  --el-ink-2: #3a4341;
+  --el-ink-3: #59625f;
+  --el-ink-faint: #a9b1af;
+
+  --el-rule: rgba(13, 18, 17, 0.09);
+  --el-rule-2: rgba(13, 18, 17, 0.15);
+  --el-rule-3: rgba(13, 18, 17, 0.26);
+  --el-silver: #cdd3d1;
+  --el-silver-deep: #8a9391;
+
+  /* vault light: the primary action, the active state, the next key ("gold" names kept) */
+  --el-gold: #19c2a8;
+  --el-gold-bright: #5fe0cb;
+  --el-gold-deep: #0f9a85;
+  --el-gold-ink: #0a6c5f;      /* vault light as text on light grounds */
+  --el-on-gold: #04211c;
+  --el-gold-wash: rgba(25, 194, 168, 0.14);
+  --el-gold-edge: rgba(15, 154, 133, 0.5);
+  --el-gilt: #19c2a8;          /* flat: no gradient */
+
+  /* up, healthy, rooted */
+  --el-chlorophyll: #1f8f4e;
+  --el-chlorophyll-ink: #156e3d;
+  --el-chlorophyll-wash: rgba(31, 143, 78, 0.12);
+  --el-chlorophyll-fill: #18794a;
+  --el-on-chlorophyll: #ffffff;
+
+  /* quantum information, links, focus */
+  --el-qubit: #0d1211;          /* retired as an accent: links, focus and info are ink */
+  --el-qubit-ink: #0d1211;
+  --el-qubit-wash: rgba(13, 18, 17, 0.07);
+
+  /* down, errors, exposed keys */
+  --el-vermilion: #d23b2c;
+  --el-vermilion-ink: #ad291c;
+  --el-vermilion-wash: rgba(210, 59, 44, 0.11);
+
+  --el-amber-ink: #835600;
+  --el-amber-wash: rgba(214, 150, 20, 0.16);
+  --el-violet-ink: #0d1211;
+  --el-violet-wash: rgba(13, 18, 17, 0.07);
+
+  /* one colour per chain (chain tiles only) */
+  --el-glass-elysium: #6f5bd6;
+  --el-glass-bsc: #d9a514;
+  --el-glass-hyperevm: #1f9c84;
+  --el-glass-sol: #8c4fd8;
+  --el-glass-base: #2a62e0;
+  --el-glass-eth: #5c6fbf;
+  --el-glass-robinhood: #7aa51c;
+  --el-glass-arbitrum: #2f7fd6;
+  --el-glass-avalanche: #d24a43;
+  --el-glass-arc: #23808f;
+  --el-glass-monad: #7a4fd0;
+  --el-glass-xlayer: #4a5568;
+  --el-glass-stable: #2f9a63;
+  --el-glass-megaeth: #a2566b;
+  --el-glass-tron: #cf3d3d;
+  --el-lead: #1b2220;
+
+  --el-shadow-1: none;          /* resting panels: hairline only */
+  --el-shadow-2: 0 1px 2px rgba(10, 20, 18, 0.05), 0 10px 24px -12px rgba(10, 20, 18, 0.18);
+  --el-shadow-3: 0 2px 4px rgba(10, 20, 18, 0.06), 0 24px 48px -16px rgba(10, 20, 18, 0.28);
+  --el-inner: 0 0 0 0 transparent;
+  --el-focus: 0 0 0 2px var(--el-panel), 0 0 0 4px var(--el-qubit);
+
+  --el-ground-gradient: #eceeed; /* flat */
+  --el-canopy-tint: #e3e6e5;
+  --el-canopy-shade: #d6dad8;
+  --el-star-opacity: 0;
+  --el-grid-line: rgba(13, 18, 17, 0.045); /* the module grid on the ground */
+  --el-select: rgba(13, 18, 17, 0.07);    /* a chosen tab, filter or option (vault light is kept for the next action) */
+  --el-select-edge: rgba(13, 18, 17, 0.55);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --el-ground-deep: #070909;
+  --el-ground: #0b0e0d;        /* unlit concrete */
+  --el-raised: #111514;
+  --el-panel: #141918;
+  --el-vellum: #141918;
+  --el-well: #0e1211;
+  --el-hover: #1b2120;
+  --el-veil: rgba(11, 14, 13, 0.86);
+  --el-scrim: rgba(0, 0, 0, 0.6);
+
+  --el-ink: #e8eceb;
+  --el-ink-2: #b2bbb9;
+  --el-ink-3: #8a9492;
+  --el-ink-faint: #3e4745;
+
+  --el-rule: rgba(232, 236, 235, 0.08);
+  --el-rule-2: rgba(232, 236, 235, 0.14);
+  --el-rule-3: rgba(232, 236, 235, 0.24);
+  --el-silver: #3a4341;
+  --el-silver-deep: #8a9492;
+
+  --el-gold: #3fe3c9;
+  --el-gold-bright: #8ff0df;
+  --el-gold-deep: #19c2a8;
+  --el-gold-ink: #5fe8d1;
+  --el-on-gold: #03201b;
+  --el-gold-wash: rgba(63, 227, 201, 0.12);
+  --el-gold-edge: rgba(63, 227, 201, 0.42);
+  --el-gilt: #3fe3c9;
+
+  --el-chlorophyll: #3fcf7f;
+  --el-chlorophyll-ink: #5fdc95;
+  --el-chlorophyll-wash: rgba(63, 207, 127, 0.14);
+  --el-chlorophyll-fill: #3fcf7f;
+  --el-on-chlorophyll: #04140b;
+
+  --el-qubit: #e8eceb;
+  --el-qubit-ink: #e8eceb;
+  --el-qubit-wash: rgba(232, 236, 235, 0.09);
+
+  --el-vermilion: #f2604f;
+  --el-vermilion-ink: #ff8577;
+  --el-vermilion-wash: rgba(242, 96, 79, 0.14);
+
+  --el-amber-ink: #f0c060;
+  --el-amber-wash: rgba(240, 192, 96, 0.14);
+  --el-violet-ink: #e8eceb;
+  --el-violet-wash: rgba(232, 236, 235, 0.09);
+
+  --el-lead: #030505;
+
+  --el-shadow-1: none;
+  --el-shadow-2: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 28px -12px rgba(0, 0, 0, 0.7);
+  --el-shadow-3: 0 2px 6px rgba(0, 0, 0, 0.45), 0 28px 56px -18px rgba(0, 0, 0, 0.8);
+  --el-inner: 0 0 0 0 transparent;
+  --el-focus: 0 0 0 2px var(--el-panel), 0 0 0 4px var(--el-qubit);
+
+  --el-ground-gradient: #0b0e0d;
+  --el-canopy-tint: #111514;
+  --el-canopy-shade: #070909;
+  --el-star-opacity: 0;
+  --el-grid-line: rgba(232, 236, 235, 0.035);
+  --el-select: rgba(232, 236, 235, 0.09);
+  --el-select-edge: rgba(232, 236, 235, 0.55);
+}
+
+:root {
+  /* --- type (all open licence, self-hosted from /fonts/) --- */
+  --el-font-display: "Big Shoulders", "Arial Narrow", sans-serif;                 /* headings, in caps */
+  --el-font-stencil: "Big Shoulders Stencil", "Big Shoulders", sans-serif;       /* the wordmark, big numerals */
+  --el-font-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;    /* long copy (no serif any more) */
+  --el-font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;     /* interface */
+  --el-font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;  /* numbers, keys, hashes, addresses */
+  --el-font-initial: var(--el-font-sans);                                        /* drop capitals are retired */
+
+  --el-text-xs: 11.5px;
+  --el-text-sm: 13px;
+  --el-text-md: 14.5px;
+  --el-text-lg: 17px;
+  --el-text-read: 16.5px;
+  --el-h4: 17px;
+  --el-h3: 22px;
+  --el-h2: 32px;
+  --el-h1: clamp(38px, 5vw, 60px);
+  --el-display: clamp(56px, 8.6vw, 96px);
+  --el-track-caps: 0.06em;
+  --el-track-display: 0.005em;
+  --el-track-wordmark: 0.06em;
+
+  /* --- shape: square-cut --- */
+  --el-r-1: 2px;
+  --el-r-2: 4px;
+  --el-r-3: 6px;
+  --el-r-4: 8px;
+  --el-r-arch: var(--el-r-1);
+  --el-r-leaf: var(--el-r-1);
+
+  /* --- space (4 px base) --- */
+  --el-s-1: 4px; --el-s-2: 8px; --el-s-3: 12px; --el-s-4: 16px; --el-s-5: 24px; --el-s-6: 32px; --el-s-7: 48px; --el-s-8: 72px; --el-s-9: 112px;
+
+  /* --- motion --- */
+  --el-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --el-ease-in: cubic-bezier(0.5, 0, 0.9, 0.4);
+  --el-dur-1: 120ms;
+  --el-dur-2: 200ms;
+  --el-dur-3: 420ms;
+  --el-grow: 1200ms;
+  --el-drift: 140s;
+}

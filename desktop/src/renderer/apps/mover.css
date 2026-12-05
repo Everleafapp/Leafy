@@ -1,0 +1,32 @@
+/* Vault Mover — scoped .vm-. Seed Vault: ink, hairline rules, square corners; vault light only on the one next action (.gilt). */
+.vm { display: flex; flex-direction: column; min-width: 0; }
+.vm-head { display: flex; align-items: flex-start; gap: 12px; padding: 12px 12px 10px; border-bottom: 1px solid var(--line2); }
+.vm-title { font: 700 15px/1 var(--f-cap); letter-spacing: var(--el-track-caps); text-transform: uppercase; color: var(--text); }
+.vm-lede { font-size: 12px; line-height: 1.45; max-width: 640px; }
+.vm-sum { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line2); border-bottom: 1px solid var(--line2); }
+.vm-sum > div { display: flex; flex-direction: column; gap: 5px; padding: 8px 12px 9px; background: var(--panel); min-width: 0; }
+.vm-sum b { font: 600 15px/1 var(--f-num); color: var(--text); letter-spacing: -0.02em; white-space: nowrap; }
+.vm-pad { padding: 8px 12px; }
+.vm-empty { display: flex; flex-direction: column; gap: 12px; padding: 16px 12px; font-size: 12px; }
+.vm-how { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; line-height: 1.45; color: var(--text); max-width: 640px; }
+.vm-chain { border-bottom: 1px solid var(--line2); }
+.vm-ch { display: flex; align-items: center; gap: 8px; padding: 10px 12px 8px; font-size: 12px; }
+.vm-chn { font: 700 12.5px/1 var(--f-cap); letter-spacing: var(--el-track-caps); text-transform: uppercase; color: var(--text); }
+.vm-tbl { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.vm-tbl th { font: 600 9.5px/1 var(--f-ui); letter-spacing: var(--el-track-caps); text-transform: uppercase; color: var(--mute); text-align: left; padding: 7px 12px; border-top: 1px solid var(--line2); border-bottom: 1px solid var(--line2); background: var(--panel2); }
+.vm-tbl td { padding: 7px 12px; border-bottom: 1px solid var(--line); font-size: 12px; line-height: 1.45; vertical-align: top; overflow: hidden; text-overflow: ellipsis; }
+.vm-tbl tr:last-child td { border-bottom: 0; }
+.vm-tbl th:nth-child(1), .vm-tbl td:nth-child(1) { width: 22%; }
+.vm-tbl th:nth-child(2), .vm-tbl td:nth-child(2) { width: 11%; }
+.vm-tbl th:nth-child(3), .vm-tbl td:nth-child(3) { width: 11%; }
+.vm-tbl .r { text-align: right; }
+.vm-w { white-space: nowrap; }
+.vm-x { color: var(--neg); font-weight: 600; }
+.vm-st.signing, .vm-st.sent { color: var(--cau); }
+.vm-st.confirmed { color: var(--pos); }
+.vm-st.failed { color: var(--neg); }
+.vm-none { padding: 4px 12px 10px; font-size: 12px; }
+.vm-foot { padding: 6px 12px 10px; font-size: 11.5px; line-height: 1.45; }
+.vm-act { display: flex; align-items: center; gap: 8px; padding: 8px 12px 10px; border-top: 1px solid var(--line); font-size: 12px; }
+.vm-why { font-size: 11.5px; text-align: right; max-width: 420px; line-height: 1.35; }
+.vm-tx { font-size: 11px; margin-top: 4px; }

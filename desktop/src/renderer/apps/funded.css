@@ -1,0 +1,49 @@
+/* Funded: the followed challenge as a ruled strip of readings, the tiers as inventory sheets, the leaderboard as ruled rows. */
+.fd-site { gap: 8px; font-size: 12px; background: var(--panel2); min-height: 32px; }
+.fd-lamp { width: 7px; height: 7px; border-radius: 1px; background: var(--silver-deep); flex: none; }
+.fd-lamp.ok { background: var(--pos-fill); } .fd-lamp.cau { background: var(--cau-fill); } .fd-lamp.neg { background: var(--neg-fill); }
+.fd-acct { display: inline-flex; align-items: center; gap: 5px; color: var(--dim); font-size: 11.5px; }
+
+.fd-watch { display: grid; grid-template-columns: minmax(180px, 1.1fr) minmax(140px, 0.7fr) minmax(220px, 1.4fr) minmax(130px, 0.7fr); gap: 1px; background: var(--line2); border-bottom: 1px solid var(--line2); flex: none; }
+.fd-watch > div { background: var(--panel); padding: 11px 14px; min-width: 0; display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+.fd-watch.empty-strip { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--panel); color: var(--text2); font-size: 12.5px; }
+.fd-watch.empty-strip b { color: var(--text); }
+.fd-watch.tone-caution .fd-who { box-shadow: inset 3px 0 0 var(--cau-fill); }
+.fd-watch.tone-breach .fd-who { box-shadow: inset 3px 0 0 var(--neg-fill); }
+.fd-watch.tone-ok .fd-who { box-shadow: inset 3px 0 0 var(--text); }
+.fd-name { font: 800 17px/1 var(--f-display); letter-spacing: 0.02em; text-transform: uppercase; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fd-verdict { font: 600 12px/1.3 var(--f-ui); color: var(--text); }
+.fd-verdict.caution { color: var(--cau); } .fd-verdict.breach { color: var(--neg); } .fd-verdict.done { color: var(--dim); }
+.fd-big { font-size: 30px; line-height: 1; }
+.fd-pnl .dim { font-size: 11px; }
+.fd-limits { gap: 9px !important; }
+.fd-limit .row { gap: 4px; margin-bottom: 4px; }
+.fd-limit .num { font-size: 11.5px; }
+.fd-limit .gauge { height: 5px; }
+.fd-room > div { display: flex; flex-direction: column; gap: 2px; white-space: nowrap; }
+.fd-room .num { font-size: 13px; }
+.fd-room .btn { align-self: flex-start; margin-top: 2px; }
+
+.fd-tiers { width: 280px; flex: none; }
+.fd-tier { display: block; width: 100%; text-align: left; padding: 10px 12px 11px; border: 0; border-bottom: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; font: inherit; transition: background-color var(--el-dur-1) var(--ease); }
+.fd-tier:hover { background: var(--raise2); }
+.fd-tier.on { background: var(--el-select); box-shadow: inset 2px 0 0 var(--text); }
+.fd-tier.off { opacity: 0.6; }
+.fd-tn { font: 800 15px/1 var(--f-display); letter-spacing: 0.03em; text-transform: uppercase; }
+.fd-rules { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin-top: 9px; font-size: 11.5px; align-items: baseline; }
+.fd-rules .k { font: 600 9.5px/1.4 var(--f-ui); letter-spacing: var(--el-track-caps); text-transform: uppercase; color: var(--mute); }
+.fd-rules .num { font-size: 11.5px; text-align: right; }
+.fd-rules > span:nth-child(even) { text-align: right; color: var(--text2); }
+.fd-foot { padding: 9px 12px; border-top: 1px solid var(--line2); background: var(--panel2); font-size: 11px; line-height: 1.45; flex: none; }
+
+.fd-row > .c-rank { width: 30px; flex: none; }
+.fd-row > .c-name { flex: 2; min-width: 130px; }
+.fd-row > .c-tier { width: 62px; flex: none; }
+.fd-row > .c-pnl { width: 74px; flex: none; }
+.fd-row > .c-dd { width: 72px; flex: none; }
+.fd-row > .c-day { width: 72px; flex: none; }
+.fd-row > .c-tr { width: 54px; flex: none; }
+.fd-row > .c-days { width: 44px; flex: none; }
+.fd-row > .c-st { width: 72px; flex: none; padding-left: 10px; }
+.fd-filter { border: 0; background: none; padding: 0; font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 2px; }
+@media (max-width: 1250px) { .fd-row > .c-day, .fd-row > .c-days { display: none; } .fd-tiers { width: 260px; } }

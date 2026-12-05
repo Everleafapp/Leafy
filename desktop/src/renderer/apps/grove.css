@@ -1,0 +1,60 @@
+/* Grove — the Leaf Vault as a living plant. Scoped .gv-. Colours only from the brand tokens. */
+.gv { background: var(--bg); min-height: 0; overflow: auto; }
+.gv-strip { gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--line); flex: none; align-items: center; }
+.gv-beta { display: inline-flex; align-items: center; gap: 5px; font: 600 10.5px/1 var(--f-ui); color: var(--el-gold-ink); }
+.gv-main { display: grid; grid-template-columns: minmax(0, 1fr) 236px; gap: 10px; padding: 10px 12px; flex: none; }
+.gv-plant { position: relative; border: 1px solid var(--line2); border-radius: var(--r); background: var(--vellum); min-height: 300px; display: flex; flex-direction: column; }
+.gv-plant svg { flex: 1; width: 100%; min-height: 260px; }
+.gv-branch { stroke: var(--el-ink-2); stroke-linecap: round; opacity: 0.82; }
+.gv-ground { stroke: var(--el-rule-3); stroke-width: 1.2; }
+.gv-vein { stroke: var(--el-chlorophyll-ink); stroke-width: 0.9; opacity: 0.55; fill: none; }
+.gv-leaf { fill: var(--el-chlorophyll); stroke: var(--el-chlorophyll-ink); stroke-width: 0.8; transition: opacity var(--el-dur-2, 220ms) var(--ease); }
+.gv-leaf.turning { fill: var(--el-gold-bright); stroke: var(--el-gold-deep); }
+.gv-leaf.lit { fill: var(--el-gold); stroke: var(--el-gold-deep); filter: drop-shadow(0 0 4px var(--el-gold-edge)); }
+.gv-leaf.fallen { fill: var(--el-silver); stroke: var(--el-silver-deep); opacity: 0.85; }
+.gv-leaf.reserved { stroke: var(--el-gold-deep); stroke-dasharray: 2 1.5; }
+.gv-bud { fill: var(--el-gold-bright); stroke: var(--el-gold-deep); stroke-width: 0.8; }
+.gv-halo { animation: gv-breathe 2.6s ease-in-out infinite; transform-origin: 0 -10px; }
+@keyframes gv-breathe { 0%, 100% { opacity: 0.55; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .gv-halo { animation: none; } .gv-leaf { transition: none; } }
+.gv-legend { gap: 12px; padding: 6px 10px; border-top: 1px solid var(--line); font-size: 11px; color: var(--dim); align-items: center; flex-wrap: wrap; }
+.gv-legend .sw { display: inline-block; width: 9px; height: 9px; border-radius: 50% 0; margin-right: 5px; vertical-align: -1px; }
+.gv-legend .sw.green { background: var(--el-chlorophyll); }
+.gv-legend .sw.gold { background: var(--el-gold); box-shadow: 0 0 5px var(--el-gold-edge); }
+.gv-legend .sw.silver { background: var(--el-silver); }
+.gv-legend .sw.bud { background: var(--el-gold-bright); border-radius: 50%; }
+.gv-side { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.gv-card { display: flex; flex-direction: column; gap: 4px; padding: 9px 11px; border: 1px solid var(--line2); border-radius: var(--r); background: var(--panel); min-width: 0; }
+.gv-card .s { font-size: 11px; line-height: 1.35; }
+.gv-big { font: 600 20px/1.1 var(--f-num); color: var(--text); letter-spacing: -0.02em; }
+.gv-big small { font-size: 11px; color: var(--dim); letter-spacing: 0; font-weight: 400; }
+.gv-addr { font-size: 12.5px; color: var(--text); }
+.gv-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--el-silver); }
+.gv-dot.on { background: var(--el-chlorophyll); box-shadow: 0 0 0 3px var(--el-chlorophyll-wash); }
+.gv-tabs { padding: 4px 12px 8px; flex: none; }
+.gv-pane { padding: 0 12px 10px; flex: 1; min-height: 120px; }
+.gv-tbl td, .gv-tbl th { padding: 5px 8px; font-size: 11.5px; text-align: left; border-bottom: 1px solid var(--line); }
+.gv-regrow { display: flex; flex-direction: column; gap: 10px; }
+.gv-rings { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.gv-rings li { display: flex; gap: 10px; align-items: baseline; padding: 6px 10px; border-left: 2px solid var(--el-chlorophyll); background: var(--panel); border-radius: 0 var(--r-sm) var(--r-sm) 0; font-size: 12px; }
+.gv-move { display: flex; flex-direction: column; gap: 10px; }
+.gv-mrow { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); gap: 8px; align-items: center; color: var(--dim); }
+.gv-steps { margin: 0; padding-left: 18px; font-size: 12px; line-height: 1.55; color: var(--text2); }
+.gv-hold { display: flex; gap: 6px; flex-wrap: wrap; }
+.gv-phrase { display: flex; flex-direction: column; gap: 10px; max-width: 640px; }
+.gv-words { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 12px; margin: 0; padding: 10px 12px; list-style: none; border: 1px solid var(--line2); border-radius: var(--r); background: var(--vellum); font: 500 13px/1.6 var(--f-num); }
+.gv-ask { display: flex; flex-direction: column; gap: 3px; }
+.gv-ask .input { width: 120px; height: 24px; }
+.gv-settings { display: flex; flex-direction: column; gap: 10px; max-width: 560px; }
+.gv-seedbed { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; padding: 28px 24px; max-width: 560px; margin: 0 auto; }
+.gv-seedbed h2 { font: 600 20px/1.2 var(--f-head, var(--f-ui)); margin: 0; color: var(--text); }
+.gv-seedbed p { margin: 0; font-size: 13px; line-height: 1.55; }
+.gv-sprout { width: 110px; height: 110px; }
+.gv-sprout path { fill: none; stroke: var(--el-ink-2); stroke-width: 3; stroke-linecap: round; }
+.gv-sprout .lf { fill: var(--el-chlorophyll); stroke: var(--el-chlorophyll-ink); stroke-width: 1.4; }
+.gv-sprout .lit { fill: var(--el-gold); filter: drop-shadow(0 0 4px var(--el-gold-edge)); }
+.gv-sprout .soil { stroke: var(--el-rule-3); stroke-width: 2; }
+.gv-build { width: 100%; display: flex; flex-direction: column; gap: 4px; }
+.gv-restore { width: 100%; display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.gv-restore textarea { width: 100%; font: 13px/1.5 var(--f-num); resize: vertical; }
+.gv-foot { padding: 8px 12px 12px; font-size: 11px; line-height: 1.45; flex: none; border-top: 1px solid var(--line); }
